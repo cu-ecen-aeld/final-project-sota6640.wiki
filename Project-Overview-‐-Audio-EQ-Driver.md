@@ -24,7 +24,7 @@
 - https://github.com/cu-ecen-aeld/final-project-sota6640
 - https://github.com/cu-ecen-aeld/final-project-Sriram-Y
 # Team project members:
-- Sonal Tamrakar
-- Sriram Yadavalli
+- Sonal Tamrakar - Responsible for host build setup and firmware
+- Sriram Yadavalli - Responsible for hosting driver code and firmware
 # Schedule Page
 - [Project Schedule](https://github.com/users/Sriram-Y/projects/1)
