@@ -5,7 +5,7 @@
     - Control the volume of frequencies across the human hearing range (20Hz - 20000Hz), divided into 6 bands.
     - For example, if the user wants higher bass we will provide the ability to boost the volume of the first 2 bands (0-60Hz and 60-250Hz ranges)
 # Hardware Block Diagram
-
+![](https://github.com/cu-ecen-aeld/final-project-sota6640/blob/main/BDIAGRAM.jpg)
 # Target Build System
 - The plan for the project is to use Buildroot 2024.02.x release and deploy on the hardware targets Raspberry Pi 3B+/4B.
 # Hardware Platform
