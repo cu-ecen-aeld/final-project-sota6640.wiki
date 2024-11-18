@@ -21,8 +21,9 @@
 # Shared Material
 - The audio driver we are utilizing is the Advanced Linux Sound Architecture (ALSA).
 # Source Code Organization
-- https://github.com/cu-ecen-aeld/final-project-sota6640
-- https://github.com/cu-ecen-aeld/final-project-Sriram-Y
+- https://github.com/cu-ecen-aeld/final-project-sota6640 -> Raspberry Pi 4b Build
+- https://github.com/cu-ecen-aeld/final-project-Sriram-Y -> Application Driver 
+- https://github.com/sota6640/final-project-sota6640-rpi3 -> Raspberry Pi 3b Build
 # Team project members:
 - Sonal Tamrakar - Responsible for host build setup and firmware
 - Sriram Yadavalli - Responsible for hosting driver code and firmware
